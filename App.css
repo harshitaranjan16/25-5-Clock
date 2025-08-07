@@ -1,0 +1,48 @@
+#app {
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 20px;
+  max-width: 500px;
+  margin: auto;
+  background-color: #f7f7f7;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.length-controls {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30px;
+}
+
+#timer {
+  font-size: 3em;
+  margin: 20px 0;
+}
+
+#controls button,
+.length-controls button {
+  font-size: 1.5em;
+  padding: 5px 15px;
+  margin: 0 5px;
+  cursor: pointer;
+  border: none;
+  background-color: #333;
+  color: white;
+  border-radius: 6px;
+}
+
+#controls {
+  margin-top: 20px;
+}
+
+span {
+  margin: 0 10px;
+  font-size: 1.5em;
+}
